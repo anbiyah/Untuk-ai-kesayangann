@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Untuk Qeis ❤️</title>
+
+<style>
+body{
+    margin:0;
+    background:linear-gradient(135deg,#ffd6e7,#ffc0cb,#ffb6c1);
+    color:white;
+    font-family:"Times New Roman";
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    text-align:center;
+}
+
+#teks{
+    font-size:40px;
+    font-weight:bold;
+    text-shadow:
+    0 0 10px white,
+    0 0 20px hotpink,
+    0 0 40px hotpink;
+    animation:fade 2s infinite alternate;
+}
+
+#hati{
+    position:absolute;
+    top:20px;
+    right:20px;
+    font-size:30px;
+    animation:love 1s infinite alternate;
+}
+
+@keyframes fade{
+    from{
+        opacity:.3;
+        transform:scale(0.95);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+@keyframes love{
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.3);
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div id="teks">
+ALOOOOWWWWW ❤️
+</div>
+
+<script>
+  
+let kata=[
+"HALOOO BYUBYUUUUUUPPKUUUUUUU❤️",
+"Aku punya sesuatu buat kamu...",
+"Terima kasih yaaaaa",
+"Udah hadir di hidup akuuu",
+"I love you bwoobbbbbb"
+];
+
+let i=0;
+
+setInterval(()=>{
+i++;
+if(i<kata.length){
+document.getElementById("teks").innerHTML=kata[i];
+}
+},2500);
+
+</script>
+
+</body>
+</html>
